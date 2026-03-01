@@ -1,0 +1,49 @@
+.results-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+}
+
+.inline-icon {
+    vertical-align: middle;
+    margin-right: 0.5rem;
+    color: var(--primary);
+}
+
+.text-sm {
+    font-size: 0.8rem;
+}
+
+.highlight-success {
+    border-color: rgba(16, 185, 129, 0.4);
+}
+
+.highlight-success .stat-value {
+    color: #10b981;
+}
+
+.preview-section {
+    padding: 2rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.visualization-section {
+    padding: 2rem;
+}
